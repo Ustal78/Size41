@@ -30,6 +30,11 @@
                 </StackPanel>
             </StackPanel>
         </WrapPanel>
+        <TextBlock Name="TxtRecordCount"
+                   VerticalAlignment="Center"
+                   Margin="10,0,20,0"
+                   FontSize="16"
+                   Text="0 из 0"></TextBlock>
         <StackPanel Grid.Row="1" Orientation="Vertical" Margin="5">
             <RadioButton Content="По возрастанию стоимости" GroupName="Sort"
                          Width="300" FontSize="15" Name="RButtonUp" Checked="RButtonUp_Checked"></RadioButton>

@@ -38,6 +38,7 @@ namespace Bashkircev41Size
             UpdateServices();
         }
 
+
         private void UpdateServices()
         {
             var currentServices = Bashkircev41Entities.GetContext().Product.ToList();
