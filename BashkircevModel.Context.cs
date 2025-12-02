@@ -15,7 +15,6 @@ namespace Bashkircev41Size
     
     public partial class Bashkircev41Entities : DbContext
     {
-
         private static Bashkircev41Entities _context;
 
         public static Bashkircev41Entities GetContext()

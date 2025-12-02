@@ -147,6 +147,7 @@
       <Generator>EntityModelCodeGenerator</Generator>
       <LastGenOutput>BashkircevModel.Designer.cs</LastGenOutput>
     </EntityDeploy>
+    <None Include="App.Config" />
     <None Include="BashkircevModel.edmx.diagram">
       <DependentUpon>BashkircevModel.edmx</DependentUpon>
     </None>
@@ -158,24 +159,11 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <None Include="App.config" />
-  </ItemGroup>
-  <ItemGroup>
     <Resource Include="Res\icon.ico" />
     <Resource Include="Res\logo.png" />
     <Resource Include="Res\picture.png" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="BashkircevModel.Context.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <LastGenOutput>BashkircevModel.Context.cs</LastGenOutput>
-      <DependentUpon>BashkircevModel.edmx</DependentUpon>
-    </Content>
-    <Content Include="BashkircevModel.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>BashkircevModel.edmx</DependentUpon>
-      <LastGenOutput>BashkircevModel.cs</LastGenOutput>
-    </Content>
     <Resource Include="Img\B320R5.jpg" />
     <Resource Include="Img\D329H3.jpg" />
     <Resource Include="Img\D572U8.jpg" />
@@ -189,6 +177,18 @@
   </ItemGroup>
   <ItemGroup>
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BashkircevModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>BashkircevModel.edmx</DependentUpon>
+      <LastGenOutput>BashkircevModel.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="BashkircevModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>BashkircevModel.edmx</DependentUpon>
+      <LastGenOutput>BashkircevModel.cs</LastGenOutput>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
